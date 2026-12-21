@@ -8,10 +8,11 @@
 
 Context-as-a-Service: generate and maintain AI-ready context (CLAUDE.md, AGENTS.md, architecture docs, prompt templates) for any GitHub or GitLab repo, with a memory layer over its history.
 
-**Stack:** TypeScript (68 files), Markdown (11 files), YAML (8 files), JSON (6 files), Python (1 file) · TypeScript
+**Stack:** TypeScript (68 files), Markdown (12 files), YAML (7 files), JSON (6 files), Python (1 file) · TypeScript
 
 ## Repository layout
 
+- `.context/`
 - `.github/` — GitHub config (CI, templates)
 - `docs/` — documentation
 - `editors/`
